@@ -158,8 +158,8 @@
   },
   "buildLog": {
     "path": "evidence/build.log",
-    "normalization": "Trailing whitespace removed from each line.",
+    "normalization": "Trailing whitespace removed from each line; home directory paths shortened to ~/.",
     "originalSHA256": "a7512e05f1a8d3ed0fdc61e047d62815e43cadefd817faaae0d7e0ac36f35a0f",
-    "savedSHA256": "e3bc871292c724f8af4c372cf8020424f460dfde90d79a2b2a187b347c43bee8"
+    "savedSHA256": "f959327d353936814d4bfff366286ab512c12cf4cf08b78464727aa78b6ebc4c"
   }
 }

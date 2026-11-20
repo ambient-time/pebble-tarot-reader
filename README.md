@@ -1,10 +1,12 @@
 # Tarot Reader
 
-A pocket reading table for Pebble. Draw a card, turn it over, and spend a moment
+A pocket reading table for Pebble watches. Draw a card, turn it over, and spend a moment
 with its meaning. The complete 78-card Rider–Waite–Smith deck lives on the watch,
 along with A. E. Waite's upright and reversed meanings. Everything works offline.
 
 [![Get Tarot Reader](https://img.shields.io/badge/Pebble-Get_Tarot_Reader-2563eb?style=flat-square)](https://apps.repebble.com/cadd533080f245c4b7bd8b4a) [![MIT code license](https://img.shields.io/badge/Code-MIT-181717?style=flat-square)](LICENSE) [![Ambient Time collection](https://img.shields.io/badge/Ambient_Time-Collection-181717?style=flat-square)](https://ambient-time.com/watch/pebble/)
+
+<img src="evidence/readability-v0.2/emery-card.png" alt="A revealed, reversed Sun card on a Pebble Time 2" width="200"> <img src="evidence/readability-v0.2/emery-celtic-cross.png" alt="The Celtic Cross overview on a Pebble Time 2" width="200">
 
 Choose a single card, a past/present/emerging three-card spread, the ten-card
 Celtic Cross, or an open table with five, six, or seven cards. The Celtic Cross
@@ -31,8 +33,8 @@ notes use shorter, gender-neutral wording. Readings offer prompts for reflection
 
 ## Credits
 
-App and adaptation: Luke Steuber. Illustrations: Pamela Colman Smith. Meanings:
-A. E. Waite, *The Pictorial Key to the Tarot* (1910). The original illustrations
+I wrote the app and adapted the deck and text. Illustrations: Pamela Colman Smith.
+Meanings: A. E. Waite, *The Pictorial Key to the Tarot* (1910). The original illustrations
 and text are public domain.
 
 The artwork comes from the [Wikimedia Commons Pictorial Key collection](https://commons.wikimedia.org/wiki/Category:The_Pictorial_Key_to_the_Tarot),
@@ -55,9 +57,10 @@ python3 test/assets.py
 python test/emulator.py diorite --fresh
 ```
 
-Declared targets: Basalt, Chalk, Diorite, Emery, Flint, and Gabbro. This package
-is a watchapp, with button input and no background clock loop. It does not target
-the original Aplite watches. [Version 0.2.0 is on the Pebble Appstore](https://apps.repebble.com/cadd533080f245c4b7bd8b4a).
+Tarot Reader is a watchapp, with button input and no background clock loop. It runs on
+Basalt (Pebble Time and Time Steel), Chalk (Time Round), Diorite (Pebble 2),
+Emery (Pebble Time 2), Flint (Pebble 2 Duo) and Gabbro (Pebble Round 2). It does not
+target the original Aplite watches. [Version 0.2.0 is on the Pebble Appstore](https://apps.repebble.com/cadd533080f245c4b7bd8b4a).
 
 `reference/cards.json` pins the complete supplied text. `reference/art/` holds
 the 78 original snapshots. `reference/sources.json` records their hashes and
@@ -77,12 +80,12 @@ The original 0.1.0 menu was installed and captured on a Time 2.
 The 0.2.0 readability changes are covered in [the review](reference/readability-review.md).
 
 See [evidence/readability-v0.2/validation.json](evidence/readability-v0.2/validation.json) for the tested binary,
-native targets, and screenshots. Emulator checks do not establish physical-watch
-readability or battery performance.
+native targets, and screenshots. Build logs in earlier commits contain absolute
+paths from the original build machine.
 
 ## License
 
-Luke Steuber’s application and adaptation code uses the [MIT License](LICENSE).
+My application and adaptation code uses the [MIT License](LICENSE), copyright 2026 Luke Steuber.
 The historical artwork and text retain their original attribution; the source
 packet has separate upstream terms. See [Third-party notices](THIRD_PARTY_NOTICES.md).
 
@@ -90,5 +93,4 @@ packet has separate upstream terms. See [Third-party notices](THIRD_PARTY_NOTICE
 
 [Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
 
-Made by [Luke Steuber](https://lukesteuber.com). Questions or collaboration:
-[luke@lukesteuber.com](mailto:luke@lukesteuber.com).
+Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
