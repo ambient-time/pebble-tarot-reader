@@ -89,8 +89,6 @@ My application and adaptation code uses the [MIT License](LICENSE), copyright 20
 The historical artwork and text retain their original attribution; the source
 packet has separate upstream terms. See [Third-party notices](THIRD_PARTY_NOTICES.md).
 
-## Around here
+## Related
 
-[Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
-
-Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
+- [Pebble collection](https://ambient-time.com/watch/pebble/)
