@@ -156,10 +156,5 @@
     "gabbro-second-card.png": "5503eb0b0464d8cfcd49463f7478f8eb291f8c96eb0ea836daf04d28e7bebf8f",
     "gabbro-three-cards.png": "a5d2f69c2e06d16dee7d48c73d808654cf91a9d6c6a18e3645c46d6c158fa19a"
   },
-  "buildLog": {
-    "path": "evidence/build.log",
-    "normalization": "Trailing whitespace removed from each line; home directory paths shortened to ~/.",
-    "originalSHA256": "a7512e05f1a8d3ed0fdc61e047d62815e43cadefd817faaae0d7e0ac36f35a0f",
-    "savedSHA256": "f959327d353936814d4bfff366286ab512c12cf4cf08b78464727aa78b6ebc4c"
-  }
+  "historicalSnapshot": "Pre-release validation record. Publication and physical-watch status describe the recorded testing date, before the 0.2.0 release documented in README.md."
 }

@@ -5,6 +5,7 @@ from pathlib import Path
 from PIL import Image, ImageOps, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
+(ROOT / 'resources/data').mkdir(parents=True, exist_ok=True)
 cards = json.loads((ROOT / 'reference/cards.json').read_text())['cards']
 major = ['The Fool', 'The Magician', 'The High Priestess', 'The Empress',
          'The Emperor', 'The Hierophant', 'The Lovers', 'The Chariot', 'Fortitude',

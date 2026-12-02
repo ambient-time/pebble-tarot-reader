@@ -2,3 +2,5 @@ build/
 .lock-waf_*
 __pycache__/
 *.pyc
+/resources/data/*.bin
+/evidence/**/build.log
