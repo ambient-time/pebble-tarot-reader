@@ -1,8 +1,12 @@
 # Tarot Reader readability review
 
+Historical snapshot from September 7, 2026, before the documented 0.2.0 release.
+Publication and physical-watch status below describe that review, not the current
+release. See the [README](../README.md) for release information.
+
 ## Baseline, 0.1.0
 
-Luke reported that color, contrast, element size, and the overall experience were hard to use on his Time 2. Installation and menu launch were verified on the physical Emery watch, firmware 4.36.2. A new physical screenshot attempt could not connect to the phone. Native Emery interaction was repeated before editing.
+I found that color, contrast, element size, and the overall experience were hard to use on my Time 2. Installation and menu launch were verified on the physical Emery watch, firmware 4.36.2. A new physical screenshot attempt could not connect to the phone. Native Emery interaction was repeated before editing.
 
 Button user -> choose a spread -> reveal a card -> read its meaning. Success means a visible card, its full name and orientation, readable meaning text, and a predictable Back path.
 
@@ -12,7 +16,7 @@ Measured from source: a one-card draw takes three Select presses to reveal (menu
 
 ## Changes to verify
 
-- Larger menu and reading type, black text on a plain white reading page, explicit Select prompts. High confidence in dimensions; physical readability requires Luke's follow-up. Tradeoff: fewer words fit per page. Acceptance: complete text can be scrolled, without obscured lines or clipped controls.
+- Larger menu and reading type, black text on a plain white reading page, explicit Select prompts. High confidence in dimensions; physical readability requires my follow-up. Tradeoff: fewer words fit per page. Acceptance: complete text can be scrolled, without obscured lines or clipped controls.
 - Show Continue only when a reading exists. Enlarge spread boxes where space allows, retain the ten-card map and numbered selection. Acceptance: all positions remain reachable with Up/Down, without relying on color to identify selection.
 - Add an enlarged artwork view with vertical panning. Tradeoff: one additional optional mode and resource memory. Acceptance: Back restores the exact card, panning reaches both ends, and Select still reaches its meaning.
 - Skip the overview for a single card. Before: menu -> overview -> card back -> reveal. After: menu -> card back -> reveal. Back returns to menu; multi-card overviews remain. Discovery, reveal control, saved state, and meanings are preserved. Acceptance: two Select presses reveal a one-card draw, and saved single-card readings resume directly.

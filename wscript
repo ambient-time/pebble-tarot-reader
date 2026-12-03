@@ -8,6 +8,9 @@ def configure(ctx):
     ctx.load('pebble_sdk')
 
 def build(ctx):
+    # Resources must exist before the SDK creates its resource build tasks.
+    if ctx.exec_command(['python3', ctx.path.make_node('tools/assets.py').abspath()]):
+        ctx.fatal('Resource generation failed; python3 requires Pillow.')
     ctx.load('pebble_sdk')
     binaries = []
     cached_env = ctx.env

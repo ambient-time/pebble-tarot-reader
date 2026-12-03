@@ -4,8 +4,6 @@ A pocket reading table for Pebble watches. Draw a card, turn it over, and spend 
 with its meaning. The complete 78-card Rider–Waite–Smith deck lives on the watch,
 along with A. E. Waite's upright and reversed meanings. Everything works offline.
 
-[![Get Tarot Reader](https://img.shields.io/badge/Pebble-Get_Tarot_Reader-2563eb?style=flat-square)](https://apps.repebble.com/cadd533080f245c4b7bd8b4a) [![MIT code license](https://img.shields.io/badge/Code-MIT-181717?style=flat-square)](LICENSE) [![Ambient Time collection](https://img.shields.io/badge/Ambient_Time-Collection-181717?style=flat-square)](https://ambient-time.com/watch/pebble/)
-
 <img src="evidence/readability-v0.2/emery-card.png" alt="A revealed, reversed Sun card on a Pebble Time 2" width="200"> <img src="evidence/readability-v0.2/emery-celtic-cross.png" alt="The Celtic Cross overview on a Pebble Time 2" width="200">
 
 Choose a single card, a past/present/emerging three-card spread, the ten-card
@@ -44,11 +42,13 @@ The app bundles the packet and never calls that service.
 
 ## Build and validation
 
-Requires Pebble SDK 4.33.1, Python with Pillow, and a C compiler for the draw tests.
+Requires Pebble SDK 4.33.1, `python3` with Pillow, and a C compiler for the draw tests.
+`pebble build` regenerates the resource binaries from the pinned artwork and text
+before compiling. To generate them separately, run `python3 tools/assets.py`.
 
 ```sh
-python3 tools/assets.py
 pebble build
+mkdir -p build
 cc -std=c99 -Wall -Wextra -fsanitize=address,undefined \
   test/reading.c src/c/reading.c -o build/test-reading
 build/test-reading
@@ -77,11 +77,12 @@ preserves the web example's 28% reversal chance; other spreads use 50%. Draws ar
 pseudorandom. The same seed reproduces a reading for testing.
 
 The original 0.1.0 menu was installed and captured on a Time 2.
-The 0.2.0 readability changes are covered in [the review](reference/readability-review.md).
+The 0.2.0 readability changes are covered in [the historical review](reference/readability-review.md).
 
 See [evidence/readability-v0.2/validation.json](evidence/readability-v0.2/validation.json) for the tested binary,
-native targets, and screenshots. Build logs in earlier commits contain absolute
-paths from the original build machine.
+native targets, and screenshots. The validation records are historical snapshots
+from before the documented 0.2.0 release; their publication and physical-watch
+status describe the time of testing.
 
 ## License
 

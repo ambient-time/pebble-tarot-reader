@@ -185,7 +185,7 @@ static void update(Layer *layer,GContext *ctx) {
 }
 static void show_text(bool about) {
   if(about) snprintf(meaning,sizeof(meaning),
-    "Tarot Reader\nLuke Steuber\n\nChoose a spread. Up and Down move between cards. Select opens a card, reveals it, then opens its meaning. Hold Select on a revealed card to enlarge the artwork. Up and Down pan it; Back returns. Back returns one step.\n\nYour last reading stays on the watch. New draws replace it. Reversals can be turned off for future draws.\n\nArt: Pamela Colman Smith. Text: A. E. Waite, The Pictorial Key to the Tarot (1910), via ekelen/tarot-api. Original artwork and text are public domain.\n\nMeanings quote the historical text, including its dated language. Read them as prompts for reflection.\n\ndatapoems.io");
+    "Tarot Reader\n\nChoose a spread. Up and Down move between cards. Select opens a card, reveals it, then opens its meaning. Hold Select on a revealed card to enlarge the artwork. Up and Down pan it; Back returns. Back returns one step.\n\nYour last reading stays on the watch. New draws replace it. Reversals can be turned off for future draws.\n\nArt: Pamela Colman Smith. Text: A. E. Waite, The Pictorial Key to the Tarot (1910), via ekelen/tarot-api. Original artwork and text are public domain.\n\nMeanings quote the historical text, including its dated language. Read them as prompts for reflection.\n\ndatapoems.io");
   else {
     const Card *card=&DECK[reading.cards[reading.selected]];
     memset(packet,0,sizeof(packet));
